@@ -1,6 +1,6 @@
 cask "aerial-analytics-platform" do
-  version "2.12.10"
-  sha256 "1db3ded46412d02b71093fcdd9c7d627cbb312a5bc48e33c3bd3a4ddc1267727"
+  version "2.12.11"
+  sha256 "c49bfe2d020f5af1e16b434cac8df1e19e73871974d80abf8a6124e99b4d9fa7"
 
   url "https://github.com/Lambdasz/Aerial-Analytics-Platform/releases/download/v#{version}/aerial-analytics-platform_#{version}_universal.dmg"
   name "Aerial Analytics Platform"
